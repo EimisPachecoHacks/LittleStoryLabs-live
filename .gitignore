@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Dot-files and dot-folders
+.*
+!.gitignore
+
+# Build artifacts
+dist/
+build/
+.next/
+.expo/
